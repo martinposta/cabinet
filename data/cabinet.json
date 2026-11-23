@@ -65,6 +65,11 @@
       "id": "4807b47251",
       "date": "2026-11-19",
       "text": "We welcome our first guests to the Cabinet of Curiosities. Visitors, please be careful. The exhibition is still being set up, and we don't want any unfortunate accidents, especially with some of the things lying around here.\n\nThank you for your patience, The Curator"
+    },
+    {
+      "id": "3bc9d5f8a7",
+      "date": "2026-11-23",
+      "text": "Two fresh arrivals just joined the cabinet: The Hand of Xerxes and the Gourd Impostor. One shows what royal excess looks like after centuries of wear, while the other is best admired from a respectful distance, especially when it starts acting sweet."
     }
   ],
   "room": {
@@ -797,115 +802,43 @@
     },
     "25fde9fe2ffc": {
       "kind": "item",
-      "name": "Mahogany Cubby Bookcase Against Black Background Removed.png",
-      "w": 1024,
-      "h": 1536,
+      "name": "Dark Mahogany Four-Shelf Bookcase Cutout.png",
+      "w": 1025,
+      "h": 1535,
       "alpha": true,
       "widths": [
         640,
-        1024
+        1025
       ],
-      "look": null,
-      "color": "#29140b",
-      "bytes": 232019,
-      "v": 1,
+      "look": "cold-night",
+      "color": "#190a06",
+      "bytes": 266235,
+      "v": 5,
       "addedAt": "2026-10-21T22:32:12.255Z",
       "shelves": [
         {
-          "x": 0.5136,
-          "y": 0.1312,
-          "w": 0.15,
-          "h": 0.17
+          "x": 0.1559,
+          "y": 0.1285,
+          "w": 0.6794,
+          "h": 0.1666
         },
         {
-          "x": 0.7,
-          "y": 0.1299,
-          "w": 0.13,
-          "h": 0.17
+          "x": 0.1696,
+          "y": 0.3396,
+          "w": 0.654,
+          "h": 0.1627
         },
         {
-          "x": 0.15,
-          "y": 0.33,
-          "w": 0.15,
-          "h": 0.18
+          "x": 0.1701,
+          "y": 0.5387,
+          "w": 0.653,
+          "h": 0.1527
         },
         {
-          "x": 0.32,
-          "y": 0.3355,
-          "w": 0.16,
-          "h": 0.17
-        },
-        {
-          "x": 0.51,
-          "y": 0.33,
-          "w": 0.15,
-          "h": 0.18
-        },
-        {
-          "x": 0.7,
-          "y": 0.3344,
-          "w": 0.14,
-          "h": 0.17
-        },
-        {
-          "x": 0.15,
-          "y": 0.54,
-          "w": 0.14,
-          "h": 0.17
-        },
-        {
-          "x": 0.32,
-          "y": 0.54,
-          "w": 0.16,
-          "h": 0.17
-        },
-        {
-          "x": 0.32,
-          "y": 0.12,
-          "w": 0.17,
-          "h": 0.18
-        },
-        {
-          "x": 0.15,
-          "y": 0.12,
-          "w": 0.15,
-          "h": 0.18
-        },
-        {
-          "x": 0.5135,
-          "y": 0.5467,
-          "w": 0.1581,
-          "h": 0.1703
-        },
-        {
-          "x": 0.6897,
-          "y": 0.5478,
-          "w": 0.1633,
-          "h": 0.1692
-        },
-        {
-          "x": 0.1445,
-          "y": 0.7605,
-          "w": 0.1406,
-          "h": 0.1399
-        },
-        {
-          "x": 0.3252,
-          "y": 0.764,
-          "w": 0.1659,
-          "h": 0.1319
-        },
-        {
-          "x": 0.5151,
-          "y": 0.7501,
-          "w": 0.1664,
-          "h": 0.1455
-        },
-        {
-          "x": 0.7046,
-          "y": 0.7533,
-          "w": 0.1468,
-          "h": 0.1375
+          "x": 0.1798,
+          "y": 0.7206,
+          "w": 0.6314,
+          "h": 0.1565
         }
       ]
     },
@@ -1245,16 +1178,84 @@
       "bytes": 772262,
       "v": 1,
       "addedAt": "2026-11-20T18:37:09.046Z"
+    },
+    "741749d7f06d": {
+      "kind": "item",
+      "name": "blaster.png",
+      "w": 1600,
+      "h": 897,
+      "alpha": true,
+      "widths": [
+        640,
+        1280,
+        1600
+      ],
+      "look": "candlelit",
+      "color": "#332a27",
+      "bytes": 251380,
+      "v": 1,
+      "addedAt": "2026-11-22T00:23:44.371Z"
+    },
+    "f9a287fe96e1": {
+      "kind": "item",
+      "name": "DSCF2797.png",
+      "w": 976,
+      "h": 1600,
+      "alpha": true,
+      "widths": [
+        640,
+        976
+      ],
+      "look": "candlelit",
+      "color": "#5e4c34",
+      "bytes": 380322,
+      "v": 2,
+      "addedAt": "2026-11-22T00:57:37.785Z"
+    },
+    "0ba05d5333a7": {
+      "kind": "gallery",
+      "name": "front.png",
+      "w": 2048,
+      "h": 1766,
+      "alpha": false,
+      "widths": [
+        960,
+        2048
+      ],
+      "look": null,
+      "color": "#a7a4a2",
+      "bytes": 276313,
+      "v": 1,
+      "addedAt": "2026-11-22T01:16:58.839Z"
+    },
+    "e2ce880868c4": {
+      "kind": "item",
+      "name": "dyne.png",
+      "w": 1600,
+      "h": 1463,
+      "alpha": true,
+      "widths": [
+        640,
+        1280,
+        1600
+      ],
+      "look": "candlelit",
+      "color": "#4b3c25",
+      "bytes": 656717,
+      "v": 4,
+      "addedAt": "2026-11-22T10:30:05.233Z"
     }
   },
   "items": [
     {
       "id": "candle-2",
       "media": "5e857f37a13c",
-      "x": -627.92,
-      "y": 813.73,
-      "w": 96,
-      "rotation": 0
+      "x": -639.67,
+      "y": 970.99,
+      "w": 70.4,
+      "rotation": 0,
+      "flip": true,
+      "on": "cabinet"
     },
     {
       "id": "letters-1",
@@ -1283,11 +1284,10 @@
     {
       "id": "cap",
       "media": "5d3ffa250b84",
-      "x": 1589.82,
-      "y": 800.38,
+      "x": 759.56,
+      "y": 1458.34,
       "w": 126.31,
       "rotation": 0,
-      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
       "opening": {
         "shape": "rect",
         "x": 0.08,
@@ -1314,8 +1314,8 @@
     {
       "id": "netopir",
       "media": "9a043ce814a1",
-      "x": 1233.28,
-      "y": 832.91,
+      "x": 1317.9,
+      "y": 1376.97,
       "w": 120,
       "rotation": 0,
       "sits": "mahogany-cubby-bookcase-against-black-ba-2",
@@ -1330,8 +1330,8 @@
     {
       "id": "pixie",
       "media": "616a25dac4ed",
-      "x": 1420.95,
-      "y": 546.59,
+      "x": 1387.99,
+      "y": 1377.89,
       "w": 122.17,
       "rotation": 0,
       "sits": "mahogany-cubby-bookcase-against-black-ba-2",
@@ -1478,11 +1478,10 @@
     {
       "id": "cap2",
       "media": "16119c21ba07",
-      "x": 1419.9,
-      "y": 1124.09,
+      "x": 863.85,
+      "y": 1406.58,
       "w": 126.28,
       "rotation": 0,
-      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
       "opening": {
         "shape": "rect",
         "x": 0.06,
@@ -1528,6 +1527,7 @@
       "y": 1484.26,
       "w": 122,
       "rotation": 14.6,
+      "z": 1,
       "opening": {
         "shape": "rect",
         "x": 0.15,
@@ -1634,26 +1634,26 @@
     {
       "id": "svicen-polozeny",
       "media": "5e857f37a13c",
-      "x": 997.7,
-      "y": 136.33,
-      "w": 87.46,
+      "x": 494.8,
+      "y": 957.96,
+      "w": 70.82,
       "rotation": 0,
-      "z": -4
+      "z": -4,
+      "on": "cabinet"
     },
     {
       "id": "brouk-2",
       "media": "baf35750b6d5",
-      "x": 1587.75,
-      "y": 529.55,
+      "x": 600.97,
+      "y": 1492.26,
       "w": 120,
-      "rotation": 0,
-      "sits": "mahogany-cubby-bookcase-against-black-ba-2"
+      "rotation": 0
     },
     {
       "id": "netopyr-2",
       "media": "40e29b1e37dd",
-      "x": 1416.03,
-      "y": 818.65,
+      "x": 1539.17,
+      "y": 1348.27,
       "w": 147.36,
       "rotation": 0,
       "sits": "mahogany-cubby-bookcase-against-black-ba-2"
@@ -1661,8 +1661,8 @@
     {
       "id": "antique-hourglass-in-dramatic-light-back",
       "media": "3b2668ced97d",
-      "x": 1064.59,
-      "y": 826.87,
+      "x": 1474.17,
+      "y": 1356.5,
       "w": 79.46,
       "rotation": 0,
       "sits": "mahogany-cubby-bookcase-against-black-ba-2"
@@ -1670,8 +1670,8 @@
     {
       "id": "kytka4-2",
       "media": "03ecdab33521",
-      "x": 1241.52,
-      "y": 1130.67,
+      "x": 1552.63,
+      "y": 1103.34,
       "w": 120,
       "rotation": 0,
       "sits": "mahogany-cubby-bookcase-against-black-ba-2"
@@ -1679,13 +1679,14 @@
     {
       "id": "dscf2756",
       "media": "92fd36086931",
-      "x": 589.42,
-      "y": 649.64,
+      "x": 1319.7,
+      "y": 814.42,
       "w": 240.71,
       "rotation": 0,
+      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
       "plaqueAt": {
-        "dx": 100.9,
-        "dy": 178.5
+        "dx": 95.5,
+        "dy": 181.4
       },
       "exhibit": {
         "slug": "skulloflarsmoller",
@@ -1696,7 +1697,7 @@
         "tags": [],
         "gallery": [
           "92fd36086931",
-          "f8a6bb0d310d"
+          "0ba05d5333a7"
         ],
         "plaque": true
       }
@@ -1728,17 +1729,14 @@
     {
       "id": "dscf2765",
       "media": "9814ae499102",
-      "x": 305.35,
-      "y": 969.82,
-      "w": 140.35,
+      "x": -965,
+      "y": 322.13,
+      "w": 111.58,
       "rotation": 0,
-      "locked": true,
-      "flip": true,
       "plaqueAt": {
-        "dx": 99.4,
-        "dy": 168.6
+        "dx": 84.6,
+        "dy": 146.6
       },
-      "on": "cabinet",
       "exhibit": {
         "slug": "mysteriousidol",
         "inv": 2,
@@ -1945,8 +1943,8 @@
     {
       "id": "rustic-wooden-shelf-with-ornate-brackets",
       "media": "d6849b20c2d8",
-      "x": 604.19,
-      "y": 796.22,
+      "x": 317.26,
+      "y": 1751.84,
       "w": 400,
       "rotation": 0
     },
@@ -1954,7 +1952,7 @@
       "id": "tabule",
       "media": "f5907fc1bc41",
       "x": -1039.58,
-      "y": 648.1,
+      "y": 707.17,
       "w": 213.27,
       "rotation": 0.8,
       "opens": "notices",
@@ -1969,11 +1967,11 @@
     {
       "id": "stack-of-antique-leather-books",
       "media": "b066133823b8",
-      "x": -680.12,
-      "y": 989.67,
-      "w": 273.36,
+      "x": 1462.72,
+      "y": 1119.76,
+      "w": 231.44,
       "rotation": 0,
-      "on": "cabinet"
+      "sits": "mahogany-cubby-bookcase-against-black-ba-2"
     },
     {
       "id": "antique-book-stack-with-gilded-spines",
@@ -1985,19 +1983,10 @@
       "flip": true
     },
     {
-      "id": "antique-botanical-book-stack-cutout",
-      "media": "e2eb3e305bcc",
-      "x": -780.55,
-      "y": 1341.46,
-      "w": 249.33,
-      "rotation": 0,
-      "flip": true
-    },
-    {
       "id": "stack-of-antique-leather-books-2",
       "media": "b066133823b8",
-      "x": 1259.84,
-      "y": 179.51,
+      "x": 1545.72,
+      "y": 169.22,
       "w": 253.79,
       "rotation": 0
     },
@@ -2009,6 +1998,84 @@
       "w": 287.75,
       "rotation": 0,
       "flip": true
+    },
+    {
+      "id": "blaster",
+      "media": "741749d7f06d",
+      "x": 1317.13,
+      "y": 514.97,
+      "w": 326.74,
+      "rotation": 0,
+      "plaqueAt": {
+        "dx": 11.6,
+        "dy": 157.2
+      },
+      "off": true,
+      "exhibit": {
+        "slug": "blaster",
+        "inv": 19,
+        "title": "Pfläger-Katsumata Series D 5223",
+        "medium": "",
+        "description": "The PK-D 5223 is a piece of solid iron from the dark streets of Los Angeles, where the neon never goes out and the rain only takes a break by mistake. Blasters like this were standard issue for runners tasked with retiring rogue replicants before they caused too much trouble. Plenty of metal edges and blinking lights that looked damn cool.\n\nWhether it brings back old memories of the job or long night shifts over a bowl of noodles, it still carries the cold edge of that era. After all, the biggest question in this town was never whether the gun would fire, but whether you might actually be a replicant yourself.\n\nYear created: 2025\nDimensions: 16 x 25,8 x 5 cm",
+        "tags": [],
+        "gallery": [],
+        "plaque": true
+      }
+    },
+    {
+      "id": "dscf2797",
+      "media": "f9a287fe96e1",
+      "x": 289.49,
+      "y": 859.56,
+      "w": 194.81,
+      "rotation": 0,
+      "plaqueAt": {
+        "dx": 124.2,
+        "dy": 305.3
+      },
+      "on": "cabinet",
+      "exhibit": {
+        "slug": "thehandofxerxes",
+        "inv": 20,
+        "title": "The Hand of Xerxes",
+        "medium": "",
+        "description": "This mummified right hand belonged to the Persian King of Kings, Xerxes I, a man who genuinely believed he could conquer Greece and casually ordered the sea to be whipped when it ruined his bridge. After his death, royal embalmers decided standard preservation was beneath the ruler of half the known world, soaking the limb in a cocktail of rare oils and resins that turned the skin this unmistakable shade of bluish-purple.\n\nEven in eternity, the Great King refused to travel light. His attendants left massive gold rings on his fingers, ornate lion-embossed armor on his wrist, and an assortment of chains and beads, knowing full well that sending a monarch of his stature into the afterlife without proper bling would have been a fatal faux pas. As proof of his former might and untamed ego, this hand still gets the point across.\n\nYear :  August 465 BC\nDimensions: 30,5 x 14 x 9.5 cm",
+        "tags": [],
+        "gallery": [],
+        "plaque": true
+      }
+    },
+    {
+      "id": "rustic-wooden-shelf-with-ornate-brackets-3",
+      "media": "a4052b39507e",
+      "x": -959.31,
+      "y": 434.38,
+      "w": 238.24,
+      "rotation": 0
+    },
+    {
+      "id": "dyne",
+      "media": "e2ce880868c4",
+      "x": 1315.89,
+      "y": 488.28,
+      "w": 258.66,
+      "rotation": 0,
+      "flip": true,
+      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
+      "plaqueAt": {
+        "dx": -243.5,
+        "dy": 234.8
+      },
+      "exhibit": {
+        "slug": "gourdimpostor",
+        "inv": 21,
+        "title": "Gourd Impostor",
+        "medium": "",
+        "description": "While its subterranean cousins rely on the classic treasure chest routine, this seasonal subspecies of mimic figured out that children on Halloween make for much easier prey. It perfectly imitates an ordinary autumn pumpkin, concealing a stash of sweets right beneath its twisted stem to serve as reliable bait.\nIt can sit motionless on a front porch for hours, counting on the evening gloom to hide the extra pairs of glossy spider-like eyes and jagged mandibles blending into its rind. The moment a hand reaches out for a treat, the trap snaps shut. Fortunately, this specimen was secured well before October, though we still strongly advise against touching the stem, no matter what you hear rattling inside.\n\nAge: Unknown \nDimensions: 20,2 x 21,7 x 22 cm",
+        "tags": [],
+        "gallery": [],
+        "plaque": true
+      }
     }
   ],
   "handCandle": {
