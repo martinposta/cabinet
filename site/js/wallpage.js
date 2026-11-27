@@ -89,5 +89,5 @@ export async function startWallPage(data) {
   const start = router.start;
   if (start) { camera.focusOn(...worldPos(start)); openExhibit(start, false); }
   // first visit: show that the wall can be dragged (hints.js)
-  wallHints({ camera, opensOnExhibit: !!start });
+  wallHints();
 }

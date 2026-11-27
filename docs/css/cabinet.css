@@ -244,25 +244,23 @@ html body.candle-cursor:not(.viewer-open),html body.candle-cursor:not(.viewer-op
 .hand-candle{position:fixed;left:0;top:0;z-index:25;pointer-events:none;will-change:transform}
 body.viewer-open .hand-candle{display:none}
 /* Cursors that say what a thing does (Martin, 2026-11-27): an eye over what opens (exhibits, the notices board),
-   a pointing hand over a drawer front, and – until the visitor first moves the wall (body.drag-hint, wallpage.js)
-   – an open hand, closed while dragging. 32 px (64 for 2x): a browser never swaps a cursor that small for the
-   arrow near the window's edge, unlike the candle. The candle's own rule is injected later by cursor.js with
-   the same !important, so these carry an id-weight (:not(#_)) to win; the order among them is the specificity:
-   a thing that opens beats the drag hint, dragging beats both. Inside the viewer (viewer-open) none apply. */
-/* the first-visit "Click and drag to move" (hints.js): quiet, low on the screen, gone after a few seconds */
+   a pointing hand over a drawer front; the candle everywhere else. 32 px (64 for 2x): a browser never swaps a
+   cursor that small for the arrow near the window's edge, unlike the candle. The candle's own rule is injected
+   later by cursor.js with the same !important, so these carry an id-weight (:not(#_)) to win. Inside the
+   viewer (viewer-open) none apply. */
+/* the first-visit "Click and drag to move" (hints.js): quiet, low on the screen, there until the wall is first moved;
+   it catches clicks (an exhibit under it must not open by accident), a drag from it still moves the wall */
 .drag-panel{position:fixed;left:50%;bottom:calc(8vh + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:12px;
   padding:10px 22px 10px 14px;border-radius:999px;border:1px solid rgba(226,189,110,.4);background:rgba(8,10,7,.66);color:var(--ink);
   font:400 17px/1 var(--f-label);letter-spacing:.06em;opacity:0;transform:translate(-50%,8px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
 .drag-panel.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .drag-panel img{display:block;width:32px;height:32px}
 body.viewer-open .drag-panel{display:none}
-html body.drag-hint:not(.viewer-open) *:not(#_){cursor:url(../img/cursors/grab-32.png) 16 18,grab!important;cursor:image-set(url(../img/cursors/grab-32.png) 1x,url(../img/cursors/grab-64.png) 2x) 16 18,grab!important;cursor:-webkit-image-set(url(../img/cursors/grab-32.png) 1x,url(../img/cursors/grab-64.png) 2x) 16 18,grab!important}
 html body:not(.viewer-open) .piece.work:not(#_),html body:not(.viewer-open) .piece.opens:not(#_),
 html body:not(.viewer-open) .frame.work:not(#_),html body:not(.viewer-open) .frame.work *:not(#_),
 html body:not(.viewer-open) .shelf.work:not(#_),html body:not(.viewer-open) .shelf.work *:not(#_),
 html body:not(.viewer-open) .cab-obj.work:not(#_),html body:not(.viewer-open) .tray .item.work:not(#_){cursor:url(../img/cursors/eye-32.png) 16 16,pointer!important;cursor:image-set(url(../img/cursors/eye-32.png) 1x,url(../img/cursors/eye-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(../img/cursors/eye-32.png) 1x,url(../img/cursors/eye-64.png) 2x) 16 16,pointer!important}
 html body:not(.viewer-open) .drawer .front:not(#_),html body:not(.viewer-open) .drawer .front *:not(#_){cursor:url(../img/cursors/pull-32.png) 14 5,pointer!important;cursor:image-set(url(../img/cursors/pull-32.png) 1x,url(../img/cursors/pull-64.png) 2x) 14 5,pointer!important;cursor:-webkit-image-set(url(../img/cursors/pull-32.png) 1x,url(../img/cursors/pull-64.png) 2x) 14 5,pointer!important}
-html body.drag-hint.dragging:not(.viewer-open) *:not(#_){cursor:url(../img/cursors/grabbing-32.png) 16 18,grabbing!important;cursor:image-set(url(../img/cursors/grabbing-32.png) 1x,url(../img/cursors/grabbing-64.png) 2x) 16 18,grabbing!important;cursor:-webkit-image-set(url(../img/cursors/grabbing-32.png) 1x,url(../img/cursors/grabbing-64.png) 2x) 16 18,grabbing!important}
 /* with moving cast shadows the baked "light from above" shadows shrink to a contact shadow, or every
    picture would carry two shadows pointing in different directions */
 body.cast .frame{box-shadow:inset 0 0 0 2px rgba(255,236,180,.28),inset 0 0 0 4px rgba(40,22,4,.45),inset 0 0 calc(var(--fw) * .9) rgba(30,14,0,.55),0 3px 6px rgba(0,0,0,.45)}

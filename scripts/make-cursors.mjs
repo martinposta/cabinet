@@ -17,13 +17,8 @@ const ICONS = {
   // the eye: look at an exhibit
   eye: build(`<path fill="F" d="M7 32c7-10.5 15.5-16 25-16s18 5.5 25 16c-7 10.5-15.5 16-25 16S14 42.5 7 32z"/><path fill="F" d="M32 24.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 1 1 0-15z"/><path d="M15 15l3 4.5M32 8.5v5.5M49 15l-3 4.5"/>`,
     `<circle cx="32" cy="32" r="3.2" fill="${BRASS}"/>`),
-  // two bare footprints: walk in
-  feet: build(`<path fill="F" d="M14.5 34c-1-6 1.5-11 6.5-11.5s8 4 7.5 10c-.4 5-2.2 9-2.5 14c-.3 4.5-2 8-5.5 8s-5-3.5-5-7.5c0-5.5.1-8.5-1-13z"/><path fill="F" d="M36.5 22c-1-6 1.5-11 6.5-11.5s8 4 7.5 10c-.4 5-2.2 9-2.5 14c-.3 4.5-2 8-5.5 8s-5-3.5-5-7.5c0-5.5.1-8.5-1-13z"/>`,
-    [[15.5,17.5],[20,15.5],[24.5,16.5],[37.5,5.5],[42,3.5],[46.5,4.5]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="2.7" fill="${BRASS}" stroke="${INK}" stroke-width="1.6"/>`).join('')),
-  // open hand: grab the wall
+  // open hand: the "Click and drag to move" panel (hints.js)
   grab: build(`<path fill="F" d="M21 35V17a3.3 3.3 0 0 1 6.6 0v13V12a3.3 3.3 0 0 1 6.6 0v18V14a3.3 3.3 0 0 1 6.6 0v17.5V21a3.3 3.3 0 0 1 6.6 0v17c0 9.5-6.4 16-15 16h-2.4c-6 0-9.4-3-12.4-8l-6.4-9.5a3.3 3.3 0 0 1 5.4-3.8z"/>`),
-  // closed hand: the wall is being dragged
-  grabbing: build(`<path fill="F" d="M19 32v-4.5a3.3 3.3 0 0 1 6.6 0V30v-5a3.3 3.3 0 0 1 6.6 0v4.5V25a3.3 3.3 0 0 1 6.6 0v5V27a3.3 3.3 0 0 1 6.6 0v10c0 9.5-6.4 15.5-15 15.5h-2.4c-6 0-9.4-3-11.4-7.4l-3-8a4 4 0 0 1 4-5.4z"/>`),
   // pointing hand: open a drawer
   pull: build(`<path fill="F" d="M25 33V12a3.4 3.4 0 0 1 6.8 0v17.5V27a3.3 3.3 0 0 1 6.6 0v3V29a3.3 3.3 0 0 1 6.6 0v3v-1a3.3 3.3 0 0 1 6.6 0v8.5c0 9-6.2 15-14.6 15h-2.6c-5.6 0-8.8-2.6-11.8-7.4l-6-9.6a3.3 3.3 0 0 1 5.4-3.8z"/>`),
 };
