@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/notices.css?v=68ecdf9e41">
+<link rel="stylesheet" href="css/notices.css?v=37ed363db6">
 <!-- network only, nothing is decoded here: the wall must not make the doors page feel frozen (D14) -->
 <link rel="prefetch" href="cabinet/">
 <link rel="prefetch" href="data.json">
@@ -32,6 +32,9 @@ body{display:grid;place-items:center;font-family:"IM Fell English SC","Iowan Old
 .scene{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px}
 .doors{display:block;padding:0;border:0;background:none;cursor:pointer;line-height:0;border-radius:4px}
 .doors:focus-visible{outline:2px solid var(--gilt-hi);outline-offset:8px}
+/* what a click does: walk in through the doors, look at the notices board (cursors as on the wall, cabinet.css) */
+html body .doors:not(#_),html body .doors *:not(#_){cursor:url(img/cursors/feet-32.png) 16 16,pointer!important;cursor:image-set(url(img/cursors/feet-32.png) 1x,url(img/cursors/feet-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(img/cursors/feet-32.png) 1x,url(img/cursors/feet-64.png) 2x) 16 16,pointer!important}
+html body #nbDoors:not(#_),html body #nbDoors *:not(#_){cursor:url(img/cursors/eye-32.png) 16 16,pointer!important;cursor:image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important}
 .doors img,.doors svg{display:block;max-width:min(92vw,1100px);max-height:calc(100vh - 32px);width:auto;height:auto}
 .doors svg{width:min(92vw,calc((100vh - 32px) * .78));height:auto}
 .dark{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
@@ -67,7 +70,7 @@ html body.candle-cursor,html body.candle-cursor *{cursor:none!important}
 </main>
 <canvas class="dark" aria-hidden="true"></canvas>
 <script>window.DOORS={"ajar":"media/4c2a60b1f079/751.webp?v=1","sound":null,"candle":{"src":"media/dc6269d0e651/162.webp?v=2","h":118,"w":43,"fx":0.5,"fy":0.15,"cursor":{"w":43,"h":118,"x1":"media/dc6269d0e651/cursor-118-v2-1x.png","x2":"media/dc6269d0e651/cursor-118-v2-2x.png"}},"dark":true,"notices":[{"id":"3bc9d5f8a7","date":"2026-11-23","text":"Two fresh arrivals just joined the cabinet: The Hand of Xerxes and the Gourd Impostor. One shows what royal excess looks like after centuries of wear, while the other is best admired from a respectful distance, especially when it starts acting sweet."},{"id":"4807b47251","date":"2026-11-19","text":"We welcome our first guests to the Cabinet of Curiosities. Visitors, please be careful. The exhibition is still being set up, and we don't want any unfortunate accidents, especially with some of the things lying around here.\n\nThank you for your patience, The Curator"}],"noticesLook":{"src":"media/3a81eabd05ce/1200.webp?v=2","ar":0.9112,"area":{"x":0.1159,"y":0.1056,"w":0.7683,"h":0.7889}}};</script>
-<script type="module" src="js/doors.js?v=68ecdf9e41"></script>
+<script type="module" src="js/doors.js?v=37ed363db6"></script>
 
 </body>
 </html>
