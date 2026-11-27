@@ -248,7 +248,7 @@ body.viewer-open .hand-candle{display:none}
    cursor that small for the arrow near the window's edge, unlike the candle. The candle's own rule is injected
    later by cursor.js with the same !important, so these carry an id-weight (:not(#_)) to win. Inside the
    viewer (viewer-open) none apply. */
-/* the first-visit "Click and drag to move" (hints.js): quiet, low on the screen, there until the wall is first moved;
+/* "Click and drag to move" (hints.js), every visit: quiet, low on the screen, there until the wall is first moved;
    it catches clicks (an exhibit under it must not open by accident), a drag from it still moves the wall */
 .drag-panel{position:fixed;left:50%;bottom:calc(8vh + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:12px;
   padding:10px 22px 10px 14px;border-radius:999px;border:1px solid rgba(226,189,110,.4);background:rgba(8,10,7,.66);color:var(--ink);

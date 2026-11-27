@@ -27,7 +27,7 @@ html body #nbDoors:not(#_),html body #nbDoors *:not(#_){cursor:url(img/cursors/e
    outside the doors' own box – the doors themselves stay shut and dark */
 .door-glow{position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:4px;opacity:0;mix-blend-mode:screen;
   transition:opacity .8s ease;box-shadow:0 0 2px 1px rgba(255,232,185,1),0 0 14px 4px rgba(255,200,120,.8),0 0 50px 14px rgba(255,170,90,.5),0 0 130px 40px rgba(240,150,70,.22)}
-.doors:hover + .door-glow,.doors:focus-visible + .door-glow{opacity:1}
+.doors:hover + .door-glow,.doors:focus-visible + .door-glow{opacity:.7}
 @media (hover:none){.door-glow{display:none}}
 .doors img,.doors svg{display:block;max-width:min(92vw,1100px);max-height:calc(100vh - 32px);width:auto;height:auto}
 .doors svg{width:min(92vw,calc((100vh - 32px) * .78));height:auto}

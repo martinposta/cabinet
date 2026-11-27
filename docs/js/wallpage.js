@@ -88,6 +88,6 @@ export async function startWallPage(data) {
   // an exhibit page (e/<slug>/) opens straight into its exhibit, the wall behind it already in place
   const start = router.start;
   if (start) { camera.focusOn(...worldPos(start)); openExhibit(start, false); }
-  // first visit: show that the wall can be dragged (hints.js)
+  // show that the wall can be dragged (hints.js)
   wallHints();
 }
