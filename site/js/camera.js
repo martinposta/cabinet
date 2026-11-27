@@ -125,6 +125,10 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
   // zoom anchor keeps the wall point under the cursor fixed while zoom animates
   let anchor=null;
   let lastT=performance.now(), shadowKey="";
+  // the arrival (a hint that the wall moves, Martin 2026-11-27): the view starts lower and glides up to where it
+  // opens; any touch of the visitor's stops it where it is
+  let intro=null;
+  const stopIntro=()=>{ if(intro){ tgt.y=cam.y; intro=null; } };
 
   function tick(now){
     const dt=Math.min(48,now-lastT); lastT=now;
@@ -146,6 +150,10 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
         // derive position from zoom so the anchored point never drifts
         cam.x=anchor.wx-(anchor.sx-vw/2)/cam.z; cam.y=anchor.wy-(anchor.sy-vh/2)/cam.z;
         if(cam.z===tgt.z){ anchor=null; tgt.x=cam.x; tgt.y=cam.y; }
+      } else if(intro){
+        const t=Math.min(1,(now-intro.t0)/intro.ms), e=t<0?0:1-Math.pow(1-t,3);
+        cam.x=tgt.x; cam.y=tgt.y+intro.dy*(1-e);
+        if(t>=1) intro=null;
       } else if(!drag.active){
         cam.x+=(tgt.x-cam.x)*kp; cam.y+=(tgt.y-cam.y)*kp;
         if(Math.abs(tgt.x-cam.x)*cam.z<.3) cam.x=tgt.x;
@@ -233,6 +241,7 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
     cam.x=tgt.x=wx-(sx-vw/2)/newZ; cam.y=tgt.y=wy-(sy-vh/2)/newZ;
     clampTarget(); cam.x=tgt.x; cam.y=tgt.y;
   }
+  addEventListener("wheel",()=>stopIntro(),{capture:true,passive:true});
   addEventListener("wheel",e=>{
     if(ui.viewerOpen) return;
     e.preventDefault();
@@ -263,6 +272,7 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
     if(e.pointerType==="mouse"&&e.button!==0) return;
     ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
     if(ptrs.size===1){
+      stopIntro();
       Object.assign(drag,{active:true,id:e.pointerId,moved:false,sx:e.clientX,sy:e.clientY,lx:e.clientX,ly:e.clientY,lt:performance.now(),vx:0,vy:0});
       inertia=false; anchor=null; tgt.x=cam.x; tgt.y=cam.y;
     } else if(ptrs.size===2){
@@ -312,6 +322,7 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
   /* ---- keyboard ---- */
   addEventListener("keydown",e=>{
     if(ui.viewerOpen) return;
+    stopIntro();
     const step=140/cam.z;
     const k={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
     if(k){ e.preventDefault(); anchor=null; inertia=false; tgt.x+=k[0]*step; tgt.y+=k[1]*step; }
@@ -322,7 +333,15 @@ export function startCamera({ world, WALL: wall0, BOUNDS, PLATE, centre, START, 
 
   return {
     // move the view to a world point (keyboard focus on an exhibit)
-    focusOn(x, y) { anchor=null; inertia=false; tgt.x=x; tgt.y=y; },
+    focusOn(x, y) { stopIntro(); anchor=null; inertia=false; tgt.x=x; tgt.y=y; },
+    // the arrival glide: start `screens` of a screen height lower (never past the bottom of the room) and ease up
+    // to the opening view over `ms`, after `delay`; nothing when the visitor asked for less motion
+    arrive({ screens=.3, ms=1600, delay=250 }={}) {
+      if(reduceMotion) return;
+      const dy=Math.min(screens*vh/cam.z, rangeY(tgt.z)[1]-tgt.y);
+      if(dy*cam.z<8) return;
+      intro={dy, ms, t0:performance.now()+delay}; cam.y=tgt.y+dy; last="";
+    },
     // force a redraw on the next frame (after the viewer closes)
     invalidate() { last=""; },
     // screen px -> world px (the editor converts pointer positions with it)

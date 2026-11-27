@@ -20,6 +20,9 @@ body{display:grid;place-items:center;font-family:"IM Fell English SC","Iowan Old
 .scene{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px}
 .doors{display:block;padding:0;border:0;background:none;cursor:pointer;line-height:0;border-radius:4px}
 .doors:focus-visible{outline:2px solid var(--gilt-hi);outline-offset:8px}
+/* what a click does: walk in through the doors, look at the notices board (cursors as on the wall, cabinet.css) */
+html body .doors:not(#_),html body .doors *:not(#_){cursor:url(img/cursors/feet-32.png) 16 16,pointer!important;cursor:image-set(url(img/cursors/feet-32.png) 1x,url(img/cursors/feet-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(img/cursors/feet-32.png) 1x,url(img/cursors/feet-64.png) 2x) 16 16,pointer!important}
+html body #nbDoors:not(#_),html body #nbDoors *:not(#_){cursor:url(img/cursors/eye-32.png) 16 16,pointer!important;cursor:image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important}
 .doors img,.doors svg{display:block;max-width:min(92vw,1100px);max-height:calc(100vh - 32px);width:auto;height:auto}
 .doors svg{width:min(92vw,calc((100vh - 32px) * .78));height:auto}
 .dark{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
