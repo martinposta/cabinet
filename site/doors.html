@@ -20,6 +20,15 @@ body{display:grid;place-items:center;font-family:"IM Fell English SC","Iowan Old
 .scene{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px}
 .doors{display:block;padding:0;border:0;background:none;cursor:pointer;line-height:0;border-radius:4px}
 .doors:focus-visible{outline:2px solid var(--gilt-hi);outline-offset:8px}
+/* the notices board opens: the eye, as on the wall (cabinet.css) */
+html body #nbDoors:not(#_),html body #nbDoors *:not(#_){cursor:url(img/cursors/eye-32.png) 16 16,pointer!important;cursor:image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important;cursor:-webkit-image-set(url(img/cursors/eye-32.png) 1x,url(img/cursors/eye-64.png) 2x) 16 16,pointer!important}
+/* light from the room (Martin, 2026-11-27): hovering the doors makes a warm glow seep out around them. Laid
+   over the darkness and the casing (z-index, screen blend), so it reads as light, not as a lighter wall; only
+   outside the doors' own box – the doors themselves stay shut and dark */
+.door-glow{position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:4px;opacity:0;mix-blend-mode:screen;
+  transition:opacity .8s ease;box-shadow:0 0 2px 1px rgba(255,232,185,1),0 0 14px 4px rgba(255,200,120,.8),0 0 50px 14px rgba(255,170,90,.5),0 0 130px 40px rgba(240,150,70,.22)}
+.doors:hover + .door-glow,.doors:focus-visible + .door-glow{opacity:.7}
+@media (hover:none){.door-glow{display:none}}
 .doors img,.doors svg{display:block;max-width:min(92vw,1100px);max-height:calc(100vh - 32px);width:auto;height:auto}
 .doors svg{width:min(92vw,calc((100vh - 32px) * .78));height:auto}
 .dark{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none}
@@ -32,7 +41,7 @@ body{background-repeat:repeat;background-position:center top}
 /* the casing around the doors (admin → Místnost → Úvodní dveře): one picture with a see-through opening;
    the doors fill the opening drawn on it and the casing is laid over their edges */
 .portal{position:relative;width:min(92vw,1400px,calc((100vh - 32px) * var(--ar)));aspect-ratio:var(--ar)}
-.portal .doors{position:absolute;left:var(--ox);top:var(--oy);width:var(--ow);height:var(--oh);border-radius:0}
+.portal .doors,.portal .door-glow{position:absolute;inset:auto;left:var(--ox);top:var(--oy);width:var(--ow);height:var(--oh);border-radius:0}
 .portal .doors img,.portal .doors svg{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 /* the box the doors (or the casing) make; the notices board beside them is placed in its fractions */
 .entry{position:relative;line-height:0}
@@ -51,7 +60,7 @@ html body.candle-cursor,html body.candle-cursor *{cursor:none!important}
 </head>
 <body style="{{BODY_STYLE}}">{{GRIME}}
 <main class="scene">
-  <div class="entry">{{PORTAL_START}}<button class="doors" id="doors" type="button" aria-label="Enter the cabinet">{{CLOSED}}</button>{{PORTAL_END}}{{BOARD}}</div>
+  <div class="entry">{{PORTAL_START}}<button class="doors" id="doors" type="button" aria-label="Enter the cabinet">{{CLOSED}}</button><span class="door-glow" aria-hidden="true"></span>{{PORTAL_END}}{{BOARD}}</div>
 </main>
 <canvas class="dark" aria-hidden="true"></canvas>
 <script>window.DOORS={{DOORS}};</script>

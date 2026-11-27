@@ -63,7 +63,9 @@ function follower(src, w, h, fx, fy, hx, hy, cw, ch) {
     if (edges) {
       // where the system cursor would stick out of the window (one px of slack)
       const x = e.clientX, y = e.clientY, vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight;
-      const near = x < hx / z + 1 || y < hy / z + 1 || x > vw - (cw - hx) / z - 1 || y > vh - (ch - hy) / z - 1;
+      // …unless a small cursor of its own is showing there (an eye, a pointing hand – cabinet.css): those never get swapped
+      const own = e.target.closest?.(OWN_CURSOR);
+      const near = !own && (x < hx / z + 1 || y < hy / z + 1 || x > vw - (cw - hx) / z - 1 || y > vh - (ch - hy) / z - 1);
       if (near !== B.classList.contains("candle-edge")) B.classList.toggle("candle-edge", near);
       if (!near) { if (!el.hidden) el.hidden = true; return; }
     }
@@ -73,6 +75,9 @@ function follower(src, w, h, fx, fy, hx, hy, cw, ch) {
   document.documentElement.addEventListener("pointerleave", () => { el.hidden = true; B.classList.remove("candle-edge"); });
   return el;
 }
+
+// things with a small cursor of their own (cabinet.css, doors.html) – the candle stays out of their way at the edges
+const OWN_CURSOR = ".piece.work, .piece.opens, .frame.work, .shelf.work, .cab-obj.work, .tray .item.work, .drawer .front, #nbDoors";
 
 /** The candle as configured in data (null when none is set), resolved against the page's base URL. */
 export function candleFromData(data, mediaUrl) {

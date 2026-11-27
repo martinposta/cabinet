@@ -8,6 +8,7 @@ import { exhibitRouter } from './routing.js';
 import { openNotices } from './notices.js';
 import { createShadows, addStaticShadows } from './shadows.js';
 import { handCandle, candleFromData } from './cursor.js';
+import { wallHints } from './hints.js';
 
 export async function startWallPage(data) {
   // the painted damask and the frame ornaments are only needed without a wallpaper photo or with stand-ins
@@ -87,4 +88,6 @@ export async function startWallPage(data) {
   // an exhibit page (e/<slug>/) opens straight into its exhibit, the wall behind it already in place
   const start = router.start;
   if (start) { camera.focusOn(...worldPos(start)); openExhibit(start, false); }
+  // show that the wall can be dragged (hints.js)
+  wallHints();
 }
