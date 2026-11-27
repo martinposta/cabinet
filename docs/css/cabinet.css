@@ -241,7 +241,9 @@ body.dragging .piece.work,body.dragging .piece.opens{pointer-events:none}
 .shadows{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block;pointer-events:none}
 /* the hand candle replaces the cursor on the wall, never over the viewer */
 html body.candle-cursor:not(.viewer-open),html body.candle-cursor:not(.viewer-open) *{cursor:none!important}
-.hand-candle{position:fixed;left:0;top:0;z-index:25;pointer-events:none;will-change:transform}
+/* above everything, the notices board (z 40) included: near the window's edge this image IS the cursor, and
+   under the board it vanished – a visitor pointing low on the board saw no candle (2026-11-28) */
+.hand-candle{position:fixed;left:0;top:0;z-index:50;pointer-events:none;will-change:transform}
 body.viewer-open .hand-candle{display:none}
 /* Cursors that say what a thing does (Martin, 2026-11-27): an eye over what opens (exhibits, the notices board),
    a pointing hand over a drawer front; the candle everywhere else. 32 px (64 for 2x): a browser never swaps a
