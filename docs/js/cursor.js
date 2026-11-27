@@ -50,12 +50,20 @@ function follower(src, w, h, fx, fy, hx, hy, cw, ch) {
   el.src = src;
   document.body.appendChild(el);
   const ox = fx * w, oy = fy * h, edges = cw != null, B = document.body;
+  // Browser zoom: page coordinates shrink when the visitor zooms out (⌘−), but the cursor is still drawn at
+  // its own size – so at 80 % the strip where it sticks out is 1/0.8 times wider in page px than the cursor
+  // is, and without this the arrow showed in that difference. outerWidth/innerWidth is the zoom (window px
+  // per page px); a side panel or a sidebar only makes it larger, so it is capped at 1 – zooming in needs
+  // nothing, a wider strip than necessary only means the image a little more often.
+  let z = 1;
+  const zoom = () => { z = Math.min(1, Math.max(.25, (outerWidth || innerWidth) / innerWidth)); };
+  zoom(); addEventListener("resize", zoom);
   addEventListener("pointermove", e => {
     if (e.pointerType === "touch") return;
     if (edges) {
       // where the system cursor would stick out of the window (one px of slack)
       const x = e.clientX, y = e.clientY, vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight;
-      const near = x < hx + 1 || y < hy + 1 || x > vw - (cw - hx) - 1 || y > vh - (ch - hy) - 1;
+      const near = x < hx / z + 1 || y < hy / z + 1 || x > vw - (cw - hx) / z - 1 || y > vh - (ch - hy) / z - 1;
       if (near !== B.classList.contains("candle-edge")) B.classList.toggle("candle-edge", near);
       if (!near) { if (!el.hidden) el.hidden = true; return; }
     }

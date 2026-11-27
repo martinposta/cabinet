@@ -79,7 +79,7 @@
   },
   "view": {
     "x": -72.08,
-    "y": 18.01
+    "y": 124.44
   },
   "doors": {
     "closed": "73039ad6bde6",
@@ -1191,9 +1191,9 @@
         1600
       ],
       "look": "candlelit",
-      "color": "#332a27",
-      "bytes": 251380,
-      "v": 1,
+      "color": "#2c2421",
+      "bytes": 219659,
+      "v": 2,
       "addedAt": "2026-11-22T00:23:44.371Z"
     },
     "f9a287fe96e1": {
@@ -1941,14 +1941,6 @@
       }
     },
     {
-      "id": "rustic-wooden-shelf-with-ornate-brackets",
-      "media": "d6849b20c2d8",
-      "x": 317.26,
-      "y": 1751.84,
-      "w": 400,
-      "rotation": 0
-    },
-    {
       "id": "tabule",
       "media": "f5907fc1bc41",
       "x": -1039.58,
@@ -2002,15 +1994,15 @@
     {
       "id": "blaster",
       "media": "741749d7f06d",
-      "x": 1317.13,
+      "x": 1302.14,
       "y": 514.97,
       "w": 326.74,
       "rotation": 0,
+      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
       "plaqueAt": {
-        "dx": 11.6,
-        "dy": 157.2
+        "dx": 8.4,
+        "dy": 157.9
       },
-      "off": true,
       "exhibit": {
         "slug": "blaster",
         "inv": 19,
@@ -2056,15 +2048,14 @@
     {
       "id": "dyne",
       "media": "e2ce880868c4",
-      "x": 1315.89,
-      "y": 488.28,
+      "x": 1035.28,
+      "y": 116.28,
       "w": 258.66,
       "rotation": 0,
       "flip": true,
-      "sits": "mahogany-cubby-bookcase-against-black-ba-2",
       "plaqueAt": {
-        "dx": -243.5,
-        "dy": 234.8
+        "dx": -217.3,
+        "dy": -32.3
       },
       "exhibit": {
         "slug": "gourdimpostor",
