@@ -60,7 +60,7 @@ test('preview renders the wall template at cabinet/: tokens filled, relative URL
   assert.match(html, /<a href="list\/">/, 'noscript links the list');
   // invariant: no absolute /… paths in the public site
   assert.doesNotMatch(html, /(src|href)="\/(?!\/)/);
-  for (const f of ['css/cabinet.css', 'js/main.js', 'js/wall.js', 'js/camera.js', 'js/viewer.js', 'js/placeholders.js', 'js/util.js', 'js/doors.js', 'js/shadows.js', 'js/cursor.js', 'favicon.svg']) {
+  for (const f of ['css/cabinet.css', 'js/main.js', 'js/wall.js', 'js/camera.js', 'js/viewer.js', 'js/placeholders.js', 'js/util.js', 'js/doors.js', 'js/shadows.js', 'js/cursor.js', 'favicon-32.png', 'apple-touch-icon.png']) {
     assert.equal((await fetch(BASE + '/preview/' + f)).status, 200, f);
   }
   for (const f of ['wall.html', 'doors.html', 'list.html']) assert.equal((await fetch(BASE + '/preview/' + f)).status, 404, `template ${f} is not published`);

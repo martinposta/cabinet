@@ -58,7 +58,7 @@ body.dragging .frame.work,body.dragging .shelf.work,body.dragging .cabinet *{poi
    drawer below. z-index:0 (not auto) so the value is a number that a transition can hold; 0 paints in the
    same order as auto. */
 .drawer{position:absolute;z-index:0;transition:z-index 0s .45s}
-.drawer.open{z-index:2;transition:none}
+.drawer.open{z-index:calc(2 + var(--dz,0));transition:none} /* --dz: higher drawers above lower ones (wall.js) */
 .tray{position:absolute;inset:0;background:#1a1009;box-shadow:inset 0 0 0 7px #3b2412,inset 0 16px 20px rgba(0,0,0,.9);overflow:hidden}
 .tray::before{content:"";position:absolute;inset:7px 7px 0;background:radial-gradient(ellipse 70% 80% at 50% 30%,#2f4c37,#142219);box-shadow:inset 0 14px 18px rgba(0,0,0,.75)}
 .tray .item{position:absolute;display:block;max-width:none;transform:rotate(var(--tilt,0deg)) scaleX(var(--flip,1))}

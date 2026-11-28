@@ -259,6 +259,11 @@ export function buildWall(world, data){
       if(TRAY){ const t=d.querySelector(".tray"); t.classList.add("photo"); t.appendChild(mediaImg(data.cabinet.tray,TRAY,w,"tray-photo")); }
       el.appendChild(d); DRAWERS.push({el:d,w,h,x,y});
     });
+    // an open drawer's front slides down over the drawer below, so the higher a drawer, the higher its layer
+    // when open (cabinet.css .drawer.open) – with one layer for all, the lower drawer, later in the page,
+    // covered the front of the one above when both were open (Martin, 2026-11-28)
+    const ys=[...new Set(DRAWERS.map(D=>D.y))].sort((a,b)=>b-a);
+    DRAWERS.forEach(D=>D.el.style.setProperty("--dz",ys.indexOf(D.y)));
     // shared gradients for the brass handles
     el.insertAdjacentHTML("afterbegin",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
       <radialGradient id="hb" cx=".35" cy=".3"><stop offset="0" stop-color="#fff1bf"/><stop offset=".55" stop-color="#c9a24a"/><stop offset="1" stop-color="#5e420f"/></radialGradient>
