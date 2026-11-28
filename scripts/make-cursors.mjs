@@ -19,8 +19,6 @@ const ICONS = {
     `<circle cx="32" cy="32" r="3.2" fill="${BRASS}"/>`),
   // open hand: the "Click and drag to move" panel (hints.js)
   grab: build(`<path fill="F" d="M21 35V17a3.3 3.3 0 0 1 6.6 0v13V12a3.3 3.3 0 0 1 6.6 0v18V14a3.3 3.3 0 0 1 6.6 0v17.5V21a3.3 3.3 0 0 1 6.6 0v17c0 9.5-6.4 16-15 16h-2.4c-6 0-9.4-3-12.4-8l-6.4-9.5a3.3 3.3 0 0 1 5.4-3.8z"/>`),
-  // pointing hand: open a drawer
-  pull: build(`<path fill="F" d="M25 33V12a3.4 3.4 0 0 1 6.8 0v17.5V27a3.3 3.3 0 0 1 6.6 0v3V29a3.3 3.3 0 0 1 6.6 0v3v-1a3.3 3.3 0 0 1 6.6 0v8.5c0 9-6.2 15-14.6 15h-2.6c-5.6 0-8.8-2.6-11.8-7.4l-6-9.6a3.3 3.3 0 0 1 5.4-3.8z"/>`),
 };
 fs.mkdirSync(out, { recursive: true });
 for (const [n, svg] of Object.entries(ICONS)) {
